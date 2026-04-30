@@ -33,7 +33,7 @@ Full results with tegrastats traces are stored in `results/` (gitignored).
 The reproducible setup uses a single Dockerfile based on `dustynv/pytorch:2.7-r36.4.0`. All version pins (lerobot commit, transformers, etc.) are baked into [`docker/Dockerfile`](./docker/Dockerfile).
 
 ```bash
-git clone https://github.com/<user>/jetson-smolvla-edge-bench.git
+git clone https://github.com/furuya02/jetson-smolvla-edge-bench.git
 cd jetson-smolvla-edge-bench
 
 # Build the image

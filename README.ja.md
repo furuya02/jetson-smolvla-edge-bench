@@ -33,7 +33,7 @@ tegrastats ログ込みの詳細結果は `results/` 配下に保存されます
 再現性のあるセットアップは `dustynv/pytorch:2.7-r36.4.0` をベースにした単一 Dockerfile で完結します。lerobot コミットや transformers のバージョン pin はすべて [`docker/Dockerfile`](./docker/Dockerfile) に記述されています。
 
 ```bash
-git clone https://github.com/<user>/jetson-smolvla-edge-bench.git
+git clone https://github.com/furuya02/jetson-smolvla-edge-bench.git
 cd jetson-smolvla-edge-bench
 
 # image をビルド
